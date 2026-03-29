@@ -1,5 +1,9 @@
 # bcstm2wav
 
+<p align="center">
+  <img src="screenshot/screenshot.png" alt="Screenshot 1" width="900" style="border-radius:26px;"/>
+</p>
+
 A command-line tool that batch-converts Nintendo 3DS `.bcstm` audio files to PCM `.wav` using [vgmstream-cli](https://github.com/vgmstream/vgmstream).
 
 Written in C, targeting Linux. Inspired by [HouseBreaker's original C# tool](https://github.com/HouseBreaker/BCSTM-to-WAV-Converter).
