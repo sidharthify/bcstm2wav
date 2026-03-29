@@ -6,12 +6,18 @@ Written in C, targeting Linux. Inspired by [HouseBreaker's original C# tool](htt
 
 ## Dependencies
 
-- **gcc** (or any C11-compatible compiler)
-- **vgmstream-cli** — for the actual audio decoding
+- **gcc**
+- **vgmstream-cli**
 
 ```bash
 # Ubuntu/Debian
 sudo apt install vgmstream-tools
+
+# NixOS
+nix-shell -p vgmstream (You can also just use the nix-shell provided)
+
+# Arch
+sudo yay -S vgmstream-git
 
 # Or build from source: https://github.com/vgmstream/vgmstream
 ```
@@ -34,16 +40,10 @@ sudo make install
 bcstm2wav <file|dir> [<file|dir> ...] [-o <output_dir>]
 ```
 
-| Argument | Description |
-|---|---|
-| `<file>` | Convert a single `.bcstm` file |
-| `<dir>` | Convert all `.bcstm` files in a directory (parallel) |
-| `-o <output_dir>` | Write `.wav` files here (default: `<input_dir>/converted/`) |
-
 ### Examples
 
 ```bash
-# Convert a single file → ./converted/song.wav
+# Convert a single file
 ./bcstm2wav song.bcstm
 
 # Convert all .bcstm files in a folder
